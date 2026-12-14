@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Projeto Web-Lh Pets versão 1": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:54199;http://localhost:54200"
+    }
+  }
+}
